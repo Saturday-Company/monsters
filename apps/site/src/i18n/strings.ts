@@ -33,7 +33,7 @@ const en = {
     requirements:
       'Linux (AppImage or .deb), macOS (Apple silicon or Intel) or Windows (x64 installer), and a model: a free OpenRouter key, your own API keys, a local runtime such as Ollama or LM Studio, or a Claude or ChatGPT plan. Building from source needs Node.js 24 and pnpm 12.',
     company:
-      'Saturday Company is an Italian AI consulting and development studio, based in the province of Pistoia, that works with companies, from small businesses to large groups, and with local authorities: it analyses their processes, finds where artificial intelligence really pays off and builds the solution inside the tools they already use.',
+      'Saturday Company is an Italian company, based in Fucecchio, near Florence, that develops custom AI solutions and software for companies, from small businesses to large groups, and for local authorities: it analyses their processes, finds where artificial intelligence really pays off and builds the solution inside the tools they already use.',
   },
   what: {
     title: 'What is Monsters?',
@@ -501,7 +501,7 @@ const it: Strings = {
     requirements:
       'Linux (AppImage o .deb), macOS (Apple silicon o Intel) o Windows (installer x64), e un modello: una chiave OpenRouter gratuita, le tue chiavi API, un runtime locale come Ollama o LM Studio, oppure un piano Claude o ChatGPT. Per compilare dal sorgente servono Node.js 24 e pnpm 12.',
     company:
-      'Saturday Company è uno studio italiano di consulenza e sviluppo AI, con base in provincia di Pistoia, che lavora con aziende, dalle PMI ai grandi gruppi, e con enti locali: ne analizza i processi, individua dove l’intelligenza artificiale conviene davvero e costruisce la soluzione dentro gli strumenti che si usano già.',
+      'Saturday Company è un’azienda italiana, con sede a Fucecchio (Firenze), che sviluppa soluzioni AI e software su misura per aziende, dalle PMI ai grandi gruppi, e per enti locali: ne analizza i processi, individua dove l’intelligenza artificiale conviene davvero e costruisce la soluzione dentro gli strumenti che si usano già.',
   },
   what: {
     title: 'Cos’è Monsters?',
